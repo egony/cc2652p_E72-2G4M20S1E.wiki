@@ -1,16 +1,16 @@
-# UNDER CONSTRUCTION!!!!
-
 # Hardware and firmware development for Ebyte E72-2G4M20S1E module
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E.jpg)
 
 ## Плата в форм-факторе [стика v3](https://github.com/egony/MODKAM-STICK-V3/wiki).
 
-Эксперементальный стик на cc2652p ([модуль Ebyte E72-2G4M20S1E](https://aliexpress.ru/item/1005001265532720.html)).
+Стик на базе чипа cc2652p ([модуль Ebyte E72-2G4M20S1E](https://aliexpress.ru/item/1005001265532720.html)).
+
+Для работы со внешней антенной предполагается перерезание дорожек встроенной антенны и подпаивание к ним кабеля для соединения с SMA разьемом.
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_sch.png)
 
-Использован USB-UART чип CH340C (именно "C" в конце!).
+Использован USB-UART чип CH340C (именно "C" в конце!). Резисторы и керамические конденсаторы размера 0805, светодиоды 1206.
 
 [Прошивка координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk), скорректированная для работы с генератором и RF-Switch модуля E72_20200921.
 
