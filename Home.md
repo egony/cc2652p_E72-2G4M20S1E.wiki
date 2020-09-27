@@ -1,4 +1,6 @@
-# ZigBee координатор на базе чипа cc2652p ([модуль Ebyte E72-2G4M20S1E](https://aliexpress.ru/item/1005001265532720.html)).
+# Hardware and firmware development for Ebyte E72-2G4M20S1E module
+
+ZigBee координатор на базе чипа cc2652p ([модуль Ebyte E72-2G4M20S1E](https://aliexpress.ru/item/1005001265532720.html)).
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E.jpg)
 
