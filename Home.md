@@ -54,5 +54,5 @@
 
 Для получения базовой информации по конфигурированию одноплатников смотрите [памятку](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/readme_pi_shield.txt).
 
-Герберы будут тут.
+[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Gerber_cc2652_E72-2G4M20S1E_Pi_Shield_rev1.0.zip) этой платы.
 
