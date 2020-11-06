@@ -10,6 +10,14 @@
 
 Ниже представлены устройства (ZigBee координаторы) на базе этих модулей.
 
+Размеры и тип компонентов те же, что и в стике v3:
+C1,2 - b-case.
+C3,4 - 0805 
+R1-3 - 0805
+LED1 - green, LED2 - red.
+Buttons 3*4mm.
+Толщина PCB - 1.6mm.
+
 ## Плата в форм-факторе [стика v3](https://github.com/egony/MODKAM-STICK-V3/wiki).
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E.jpg)
