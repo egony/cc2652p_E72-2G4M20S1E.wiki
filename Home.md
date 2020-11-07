@@ -18,15 +18,12 @@
 - Buttons 3*4mm.
 - Толщина PCB - 1.6mm.
 
-## Плата в форм-факторе [стика v3](https://github.com/egony/MODKAM-STICK-V3/wiki).
+## Плата для пайки SMA прямо на модуль.
 
-![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E.jpg)
+Для работы со внешней антенной предполагается перерезание дорожек встроенной антенны и подпаивание SMA разьема непосредственно к ним. Можно не распаивать SMA и использовать встроенную антенну, но в этом случае лучше обрезать плату по линии отделяющей SMA часть.
 
-Контуры плат, типоразмеры элементов и посадочные места разьемов аналогичны [стику v3](https://github.com/egony/MODKAM-STICK-V3/wiki) (т.е. корпус от v3 подходит).
-
-Для работы со внешней антенной предполагается перерезание дорожек встроенной антенны и подпаивание к ним кабеля для соединения с SMA разьемом. Но, конечно, можно не распаивать SMA и использовать встроенную антенну.
-
-![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_sch.png)
+![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_rev.1.5.jpg)
+![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_rev.1.5_sch.png)
 
 Возможно использование как USB-A, так и Micro-USB.
 
@@ -35,6 +32,20 @@
 [Прошивка координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk), скорректированная для работы с генератором и RF-Switch модуля E72-2G4M20S1E. Настоятельно рекомендую ознакомиться с описанием прошивки!
 
 Прошивается через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип CC1352P1F. После первой прошивки через jtag возможно прошивать без использования программатора через backdoor bootloader ([примерно так](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_cc2538_uart_flash_windows.zip)).
+
+[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/cc2652_E72_coordinator_rev1.5_sma.zip) этой платы.
+
+## Плата в форм-факторе [стика v3](https://github.com/egony/MODKAM-STICK-V3/wiki).
+
+![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E.jpg)
+
+Детали и прошивка - те же самые, что и для предыдущей платы.
+
+Контуры платы, типоразмеры элементов и посадочные места разьемов аналогичны [стику v3](https://github.com/egony/MODKAM-STICK-V3/wiki) (т.е. корпус от v3 подходит).
+
+Для работы со внешней антенной предполагается перерезание дорожек встроенной антенны и подпаивание к ним кабеля для соединения с SMA разьемом. Но, конечно, можно не распаивать SMA и использовать встроенную антенну.
+
+![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_sch.png)
 
 [Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_rev1.0.zip) этой платы.
 
@@ -52,16 +63,5 @@
 Для получения базовой информации по конфигурированию одноплатников смотрите [памятку](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/readme_pi_shield.txt).
 
 [Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_Pi_Shield_rev1.0.zip) этой платы.
-
-## Мини плата для пайки SMA прямо на модуль.
-
-Для работы со внешней антенной предполагается перерезание дорожек встроенной антенны и подпаивание SMA разьема непосредственно к ним. Можно не распаивать SMA и использовать встроенную антенну, но в этом случае лучше обрезать плату по линии отделяющей SMA часть.
-
-![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_rev.1.5.jpg)
-![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_rev.1.5_sch.png)
-
-Детали и прошивка - те же самые, что и для платы в формате стика v3.
-
-[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/cc2652_E72_coordinator_rev1.5_sma.zip) этой платы.
 
 
