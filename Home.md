@@ -8,6 +8,10 @@
 
 Из особенностей этого модуля - он использует настройки генератора и RF-Switch, не совместимые с прошивками для Launchpad от [Koenkk](https://github.com/Koenkk). 
 
+[Прошивка координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk), скорректированная для работы с генератором и RF-Switch модуля E72-2G4M20S1E. Настоятельно рекомендую ознакомиться с описанием прошивки!
+
+Прошивается через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип CC1352P1F. После первой прошивки через jtag возможно прошивать без использования программатора через backdoor bootloader ([примерно так](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_cc2538_uart_flash_windows.zip)).
+
 Ниже представлены устройства (ZigBee координаторы) на базе этих модулей.
 
 Размеры и тип компонентов те же, что и в стике v3:
@@ -29,17 +33,11 @@
 
 В устройстве использован USB-UART чип CH340C (именно "C" в конце!).
 
-[Прошивка координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk), скорректированная для работы с генератором и RF-Switch модуля E72-2G4M20S1E. Настоятельно рекомендую ознакомиться с описанием прошивки!
-
-Прошивается через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип CC1352P1F. После первой прошивки через jtag возможно прошивать без использования программатора через backdoor bootloader ([примерно так](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_cc2538_uart_flash_windows.zip)).
-
 [Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/cc2652_E72_coordinator_rev1.5_sma.zip) этой платы.
 
 ## Плата в форм-факторе [стика v3](https://github.com/egony/MODKAM-STICK-V3/wiki).
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E.jpg)
-
-Детали и прошивка - те же самые, что и для предыдущей платы.
 
 Контуры платы, типоразмеры элементов и посадочные места разьемов аналогичны [стику v3](https://github.com/egony/MODKAM-STICK-V3/wiki) (т.е. корпус от v3 подходит).
 
@@ -55,8 +53,6 @@
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_PiShield.jpg)
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_PiShield_sch.png)
-
-Прошивка та же самая, что и для предыдущей платы.
 
 Следует помнить, что использование USB3 на одноплатнике может негативно влиять на работоспособность шилда (впрочем, это справедливо и для USB стиков).
 
