@@ -1,18 +1,24 @@
-# Hardware and firmware development for Ebyte E72-2G4M20S1E module
+# ZigBee стик v4
+
+### Платы и прошивки для стика v4 на базе модуля Ebyte E72-2G4M20S1E (чип cc2652p)
+_____
+Все семейство координаторов на базе чипов cc1352p/cc2652p получило общее название **ZigBee стик v4**, т.к. является наследниками [стика v3](https://github.com/egony/MODKAM-STICK-V3).
 
 Модуль Ebyte ([E72-2G4M20S1E](https://aliexpress.ru/item/1005001265532720.html)) - первый доступный для DIY модуль на основе нового чипа cc2652p. 
 
 До этого Ebyte выпускал модули на cc1352p ([E79-400DM2005S](https://github.com/egony/MODKAM-STICK-V3/wiki#%D0%91%D0%BE%D0%BD%D1%83%D1%81-%D0%A1%D1%82%D0%B8%D0%BA-%D0%BD%D0%B0-cc1352-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-ebyte-e79) и E79-900DM2005S), но в них усилитель был подключен НЕ к тракту 2.4ГГц. Кроме того, тракт 2.4ГГц работал только со внутренней (pcb) антенной, которая неудачно расположена.
 
-Модуль E72-2G4M20S1E тоже использует антенну на плате, но к этой антенне можно подпаять SMA разьем, перерезав часть соединений.
+Модуль E72-2G4M20S1E тоже использует антенну на плате, но к этой антенне можно подпаять SMA разьем, перерезав часть дорожек антенны.
 
 Из особенностей этого модуля - он использует настройки генератора и RF-Switch, не совместимые с прошивками для Launchpad от [Koenkk](https://github.com/Koenkk). 
 
-[Прошивка координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk), скорректированная для работы с генератором и RF-Switch модуля E72-2G4M20S1E. Настоятельно рекомендую ознакомиться с описанием прошивки!
+Моя [прошивка координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk), скорректированная для работы с генератором и RF-Switch модуля E72-2G4M20S1E. Настоятельно рекомендую ознакомиться с описанием прошивки!
 
-Прошивается через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип CC1352P1F. После первой прошивки через jtag возможно прошивать без использования программатора через backdoor bootloader ([примерно так](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_cc2538_uart_flash_windows.zip)).
+[Koenkk](https://github.com/Koenkk) также планирует поддерживать этот модуль в [своих прошивках](https://github.com/Koenkk/Z-Stack-firmware/tree/develop/coordinator/Z-Stack_3.x.0/bin) (на ноябрь 2020 года - в develop ветке). 
 
-Ниже представлены устройства (ZigBee координаторы) на базе этих модулей.
+Устройства прошиваются через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип CC1352P1F. После первой прошивки через jtag возможно прошивать без использования программатора через backdoor bootloader ([примерно так](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_cc2538_uart_flash_windows.zip)).
+
+Ниже представлены устройства (ZigBee координаторы) на базе этих модулей. 
 
 Размеры и тип компонентов те же, что и в стике v3:
 - C1,2 - b-case.
