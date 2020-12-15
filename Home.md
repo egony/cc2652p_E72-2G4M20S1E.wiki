@@ -36,6 +36,8 @@ _____
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_rev.1.5_sch.png)
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/E72_Antenna_Cut.jpg)
 
+Дорожки, отмеченные красным, нужно удалить и зачистить места для пайки антенного разъема.
+
 Возможно использование как USB-A, так и Micro-USB.
 
 В устройстве использован USB-UART чип CH340C (именно "C" в конце!).
