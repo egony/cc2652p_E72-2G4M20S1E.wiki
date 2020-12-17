@@ -42,6 +42,16 @@ _____
 
 В устройстве использован USB-UART чип CH340C (именно "C" в конце!).
 
+В конфиге zigbee2mqtt порт будет НЕ ttyAMA0! Будет примерно так:
+
+    serial:
+      port: /dev/ttyUSB0 # <--- уточнить, какой порт в системе появился при включении стика
+
+    advanced:
+      baudrate: 115200
+      rtscts: false
+
+
 [Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/cc2652_E72_coordinator_rev1.5_sma.zip) этой платы.
 
 ## Плата в форм-факторе [стика v3](https://github.com/egony/MODKAM-STICK-V3/wiki).
