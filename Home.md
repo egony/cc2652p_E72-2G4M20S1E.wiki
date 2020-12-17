@@ -12,7 +12,7 @@ _____
 
 Из особенностей этого модуля - он использует настройки генератора и RF-Switch, не совместимые с прошивками для Launchpad от [Koenkk](https://github.com/Koenkk). 
 
-Моя [прошивка координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk), скорректированная для работы с генератором и RF-Switch модуля E72-2G4M20S1E. Настоятельно рекомендую ознакомиться с описанием прошивки!
+Я сделал [прошивку координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk), скорректированную для работы с генератором и RF-Switch модуля E72-2G4M20S1E. Проверена временем, косяков не обнаружено. Настоятельно рекомендую ознакомиться с описанием прошивки!
 
 [Koenkk](https://github.com/Koenkk) также планирует поддерживать этот модуль в [своих прошивках](https://github.com/Koenkk/Z-Stack-firmware/tree/develop/coordinator/Z-Stack_3.x.0/bin) (на ноябрь 2020 года - в develop ветке). Следует использовать прошивку для **Zigbeer E72 by Egony**.
 
