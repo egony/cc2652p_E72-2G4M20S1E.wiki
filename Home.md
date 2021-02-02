@@ -98,6 +98,6 @@ _____
 
 Светодиоды распаиваются с двух сторон платы.
 
-[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Gerber_cc2652_E72-2G4M20S1E_rev1.7.zip) этой платы.
+[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_rev1.7.zip) этой платы.
 
 
