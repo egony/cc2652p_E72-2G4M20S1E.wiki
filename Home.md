@@ -16,7 +16,7 @@ _____
 
 [Koenkk](https://github.com/Koenkk) также планирует поддерживать этот модуль в [своих прошивках](https://github.com/Koenkk/Z-Stack-firmware/tree/develop/coordinator/Z-Stack_3.x.0/bin) (на ноябрь 2020 года - в develop ветке). Следует использовать прошивку для **Zigbeer E72 by Egony**.
 
-Устройства прошиваются через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип CC1352P1F. После первой прошивки через jtag возможно прошивать без использования программатора через backdoor bootloader ([примерно так](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/readme_cc2538-2652-1353_flash_windows.txt)).
+Устройства прошиваются через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип CC1352P1F. После первой прошивки через jtag возможно прошивать без использования программатора через backdoor bootloader ([примерно так](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip)).
 
 Ниже представлены устройства (ZigBee координаторы) на базе этих модулей. 
 
