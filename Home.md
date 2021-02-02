@@ -88,7 +88,7 @@ _____
 
 ## [В разработке] Плата для корпуса VG-S48.
 
-Плата для корпуса [VG-S48](https://aliexpress.ru/item/33004560005.html) от [Vange](https://aliexpress.ru/store/4989394)
+Плата для корпуса [VG-S48](https://aliexpress.ru/item/33004560005.html)/[AK-N-12](https://aliexpress.ru/item/32764195967.html)
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_rev.1.7.jpg)
 
@@ -97,4 +97,7 @@ _____
 Корпус предназначен для использования с USB-A, но плата поддерживает и Micro-USB.
 
 Светодиоды распаиваются с двух сторон платы.
+
+[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_Pi_Shield_rev1.7.zip) этой платы.
+
 
