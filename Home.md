@@ -52,7 +52,7 @@ _____
       rtscts: false
 
 
-[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/cc2652_E72_coordinator_rev1.5_sma.zip) этой платы.
+[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/cc2652_E72_coordinator_rev1.5_sma.zip) этой платы.
 
 Файлы для печати корпуса под эту версию стика разработки [ArtBrayko](https://t.me/ArtBrayko) можно [скачать здесь](https://www.thingiverse.com/thing:4695634).
 
