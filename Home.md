@@ -12,9 +12,9 @@ _____
 
 Из особенностей этого модуля - он использует настройки генератора и RF-Switch, не совместимые с прошивками для Launchpad от [Koenkk](https://github.com/Koenkk). 
 
-Я сделал [прошивку координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk), скорректированную для работы с генератором и RF-Switch модуля E72-2G4M20S1E. Проверена временем, косяков не обнаружено. Настоятельно рекомендую ознакомиться с описанием прошивки!
+Я сделал [прошивку координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk). Настоятельно рекомендую ознакомиться с описанием прошивки!
 
-[Koenkk](https://github.com/Koenkk) также поддерживает этот модуль в [своих прошивках](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin). Следует использовать прошивку для **Zigbeer E72 by Egony**.
+[Koenkk](https://github.com/Koenkk) также поддерживает этот модуль в [своих прошивках](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin). Следует использовать прошивку для **Zigbeer E72 by Egony**. На февраль 2021 года его прошивка не поддерживает светодиоды.
 
 Устройства прошиваются через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип CC1352P1F. 
 
