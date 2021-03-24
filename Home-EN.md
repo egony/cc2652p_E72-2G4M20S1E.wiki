@@ -95,7 +95,7 @@ Board for the factory case [VG-S48](https://aliexpress.ru/item/33004560005.html)
 
 The circuit is completely similar to the first board. To work with an external antenna, it must to cut the traces of the built-in antenna and solder the SMA connector directly to them. The built-in antenna is not intended to be used. The case in the area of ​​the antenna connector will have to be slightly cut.
 
-TBoth USB-A and Micro-USB can be used.
+Both USB-A and Micro-USB can be used.
 
 LEDs are soldered on both sides of the board.
 
