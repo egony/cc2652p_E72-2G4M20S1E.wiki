@@ -1,60 +1,60 @@
-# ZigBee стик v4 (модуль Ebyte)
+# ZigBee stick v4 (Ebyte E72-2G4M20S1E module)
 
-### Платы и прошивки для стика v4 на базе модуля Ebyte E72-2G4M20S1E (чип cc2652p)
+### PCBs and firmware for stick v4 based on Ebyte E72-2G4M20S1E module (cc2652p chip)
 _____
-Все семейство координаторов на базе чипов cc1352p/cc2652p получило общее название **ZigBee стик v4**, т.к. является наследниками [стика v3](https://github.com/egony/MODKAM-STICK-V3).
+The entire family of coordinators based on cc1352p/cc2652p chips was given the general name ZigBee stick v4, because it based on and inherits the [v3 stick](https://github.com/egony/MODKAM-STICK-V3).
 
-Модуль Ebyte ([E72-2G4M20S1E](https://aliexpress.ru/item/1005001265532720.html)) - первый доступный для DIY модуль на основе нового чипа cc2652p. 
+Ebyte module ([E72-2G4M20S1E](https://aliexpress.ru/item/1005001265532720.html)) - was first cheap and available DIY module based on new cc2652p chip. 
 
-До этого Ebyte выпускал модули на cc1352p ([E79-400DM2005S](https://github.com/egony/MODKAM-STICK-V3/wiki#%D0%91%D0%BE%D0%BD%D1%83%D1%81-%D0%A1%D1%82%D0%B8%D0%BA-%D0%BD%D0%B0-cc1352-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-ebyte-e79) и E79-900DM2005S), но в них усилитель был подключен НЕ к тракту 2.4ГГц. Кроме того, тракт 2.4ГГц работал только со внутренней (pcb) антенной, которая неудачно расположена.
+Before that, Ebyte released modules on cc1352p ([E79-400DM2005S](https://github.com/egony/MODKAM-STICK-V3/wiki#%D0%91%D0%BE%D0%BD%D1%83%D1%81-%D0%A1%D1%82%D0%B8%D0%BA-%D0%BD%D0%B0-cc1352-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-ebyte-e79) и E79-900DM2005S), but the amplifier was NOT connected to the 2.4GHz path in those modules. In addition, the 2.4GHz path only worked with the internal (pcb) antenna, which was poorly positioned for DIY devices.
 
-Модуль E72-2G4M20S1E тоже использует антенну на плате, но к этой антенне можно подпаять SMA разъем, перерезав часть дорожек антенны.
+The E72-2G4M20S1E module also uses PCB antenna, but you can solder an SMA connector to this antenna by cutting off some of the antenna tracks. Also you can use bottom pads on module for antenna connection.
 
-Из особенностей этого модуля - он использует настройки генератора и RF-Switch, не совместимые с прошивками для Launchpad от [Koenkk](https://github.com/Koenkk). Пришлось разбираться и писать свою [прошивку координатора](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk). Настоятельно рекомендую ознакомиться с описанием прошивки!
+One of the features of this module is that it uses generator and RF-Switch settings that are not compatible with [Koen's](https://github.com/Koenkk) Launchpad firmware. I had to do some reasearch and write my own [coordinator firmware](https://github.com/egony/cc2652p_E72-2G4M20S1E/tree/master/firmware/coordinator) based on [Koen's](https://github.com/Koenkk) patches. It is strongly recommend to read the description of the firmware!
 
-[Koenkk](https://github.com/Koenkk) теперь также поддерживает этот модуль в [своих прошивках](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin). Следует использовать прошивку для **Zigbeer E72 by Egony**. На февраль 2021 года его прошивка не поддерживает светодиоды.
+[Koenkk](https://github.com/Koenkk) now also supports this module in [their firmwares](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin). The firmware for **Zigbeer E72 by Egony** should be used. On March 2021, Koen's firmware does not support LEDs.
 
-Устройства прошиваются через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип CC1352P1F. 
+Devices can be flashedvia jtag [like cc2538 chip](https://modkam.ru/?p=1188), but the CC1352P1F chip should be selected. 
 
-После первой прошивки через jtag возможно прошивать без использования программатора через backdoor bootloader (через USB, если речь идет о стиках). Памятка по прошивке [в этом архиве](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip).
+After the first flashing via jtag, it is possible to flash without using a programmer via a backdoor bootloader (via USB, if we are talking about sticks). Notes for the firmware in [this archive](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip).
 
-Ниже представлены устройства (ZigBee координаторы) на базе этих модулей. 
-
-Размеры и тип компонентов те же, что и в стике v3:
+Below you can see devices (ZigBee coordinators) based on these modules.
+ 
+The sizes and types of components are the same as in the v3 stick:
 - C1,2 - b-case.
 - C3,4 - 0805 
 - R1-3 - 0805
 - LED1 - green, LED2 - red.
 - Buttons 3*4mm.
-- Толщина PCB - 1.6mm.
+- PCB thickness - 1.6mm.
 
-## Плата для пайки SMA прямо на модуль.
+## Board for soldering SMA directly to the module.
 
-Для работы со внешней антенной предполагается перерезание дорожек встроенной антенны и подпаивание SMA разъема непосредственно к ним. Можно не распаивать SMA и использовать встроенную антенну, но в этом случае лучше обрезать плату по линии отделяющей SMA часть.
+To work with an external antenna, you must cut the traces of the built-in antenna and solder the SMA connector directly to them. You can skip the SMA and use the built-in antenna, but in this case it is better to cut the board by the line that divides the SMA part.
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_rev.1.5.jpg)
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_rev.1.5_sch.png)
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/E72_Antenna_Cut.jpg)
 
-Дорожки, отмеченные красным, нужно удалить и зачистить места для пайки антенного разъема.
+The traces marked red must to be removed and the soldering spots for the antenna connector must be cleaned.
 
-Возможно использование как USB-A, так и Micro-USB.
+Both USB-A and Micro-USB can be used.
 
-В устройстве использован USB-UART чип CH340C (именно "C" в конце!). Из-за этого в конфиге zigbee2mqtt порт будет НЕ ttyAMA0! 
+The device uses a CH340C USB-UART chip (exactly "C" at the end!). Because of this, the port in the zigbee2mqtt config will NOT be ttyAMA0 or ttyACM0!
 
-Будет примерно так:
+It will be something like this:
 
     serial:
-      port: /dev/ttyUSB0 # <--- уточнить, какой порт в системе появился при включении стика
+      port: /dev/ttyUSB0 # <--- specify which port appeared in the system when the stick was plugged in
 
     advanced:
       baudrate: 115200
       rtscts: false
 
 
-[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/cc2652_E72_coordinator_rev1.5_sma.zip) этой платы.
+[Gerber files](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/cc2652_E72_coordinator_rev1.5_sma.zip) of this board.
 
-Файлы для печати корпуса под эту версию стика разработки [ArtBrayko](https://t.me/ArtBrayko) можно [скачать здесь](https://www.thingiverse.com/thing:4695634).
+Files for printing the case for this board by [ArtBrayko](https://t.me/ArtBrayko) can be [available here](https://www.thingiverse.com/thing:4695634).
 
 ## Плата в форм-факторе [стика v3](https://github.com/egony/MODKAM-STICK-V3/wiki).
 
