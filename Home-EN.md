@@ -51,53 +51,52 @@ It will be something like this:
       baudrate: 115200
       rtscts: false
 
-
 [Gerber files](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/cc2652_E72_coordinator_rev1.5_sma.zip) of this board.
 
-Files for printing the case for this board by [ArtBrayko](https://t.me/ArtBrayko) can be [available here](https://www.thingiverse.com/thing:4695634).
+Case for printing for this board by [ArtBrayko](https://t.me/ArtBrayko) can be [available here](https://www.thingiverse.com/thing:4695634).
 
-## Плата в форм-факторе [стика v3](https://github.com/egony/MODKAM-STICK-V3/wiki).
+## Board with [v3](https://github.com/egony/MODKAM-STICK-V3/wiki) dimensions.
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E.jpg)
 
-Контуры платы, типоразмеры элементов и посадочные места разъемов аналогичны [стику v3](https://github.com/egony/MODKAM-STICK-V3/wiki) (т.е. корпус от v3 подходит).
+The outlines of the board, the sizes of the elements and the footprints of the connectors are similar to the [v3 stick](https://github.com/egony/MODKAM-STICK-V3/wiki) (so the case for v3 is suitable).
 
-Для работы со внешней антенной предполагается перерезание дорожек встроенной антенны и подпаивание к ним кабеля для соединения с SMA разъемом. Но, конечно, можно не распаивать SMA и использовать встроенную антенну.
+To work with an external antenna, it you must to cut the tracks of the built-in antenna and solder a cable to them to connect to the SMA connector. But, of course, you can just use the built-in antenna.
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_sch.png)
 
-[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_rev1.0.zip) этой платы.
+[Gerber files](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_rev1.0.zip) of this board.
 
-## Шилд для одноплатников.
+## Shield for single board computers.
 
-Шилд для одноплатников типа Raspberry Pi, Orange Pi и совместимых по разъему GPIO. Устанавливается на край гребенки GPIO (для Raspbery Pi 2..4 это пины 1-10).
+Shield for single board computers like Raspberry Pi, Orange Pi and others GPIO compatible. Must to be installed on the edge of the GPIO pins (for Raspbery Pi 2..4, there are pins 1-10).
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_PiShield_rev.1.1.jpg)
 
-Обратите внимание на соединение антенного контакта модуля с платой - нужно точно совместить контакт с отверстием в плате и пропаять. Дорожки антенны на модуле следует перерезать.
+Pay attention to the connection of the antenna contact of the module to the board - you need to precisely align the contact with the hole in the board and solder. The antenna traces on the module must be cut.
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_PiShield_sch.png)
 
-Следует помнить, что использование USB3 на одноплатнике может негативно влиять на работоспособность шилда (впрочем, это справедливо и для USB стиков).
+You should know that the use of USB3 can negatively affect the performance of the shield (however, this is also true for USB sticks).
 
-Для получения базовой информации по конфигурированию одноплатников смотрите [памятку](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/readme_pi_shield.txt).
+It is strongly recommend to read the notes for basic information to [configuring single board devices](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/readme_pi_shield.txt).
 
-[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_Pi_Shield_rev1.1.zip) этой платы.
+[Gerber files](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_Pi_Shield_rev1.1.zip) of this board.
 
 ***
 
-## Плата для фабричного корпуса.
+## Board for the factory case.
 
-Плата для корпуса [VG-S48](https://aliexpress.ru/item/33004560005.html)/[AK-N-12](https://aliexpress.ru/item/32764195967.html)
+Board for the factory case [VG-S48](https://aliexpress.ru/item/33004560005.html)/[AK-N-12](https://aliexpress.ru/item/32764195967.html)
 
 ![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_rev.1.7.jpg)
 
-Схема полностью аналогична первой плате. Для работы со внешней антенной предполагается перерезание дорожек встроенной антенны и подпаивание SMA разъема непосредственно к ним. Использовать встроенную антенну не предполагается. Корпус в районе антенного разъема придется слегка подпилить. 
+The circuit is completely similar to the first board. To work with an external antenna, it must to cut the traces of the built-in antenna and solder the SMA connector directly to them. The built-in antenna is not intended to be used. The case in the area of ​​the antenna connector will have to be slightly cut.
 
-Корпус предназначен для использования с USB-A, но плата поддерживает и Micro-USB.
+TBoth USB-A and Micro-USB can be used.
 
-Светодиоды распаиваются с двух сторон платы.
+LEDs are soldered on both sides of the board.
 
-[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_rev1.7.zip) этой платы.
+[Gerber files](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_rev1.7.zip) of this board.
 
 
