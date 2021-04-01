@@ -56,19 +56,19 @@ pip3 install intelhex
 
 Нажатие кнопок не требуется.
 
-    python.exe cc2538-bsl.py -p COM3 --invoke-bootloader 3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
+    python.exe cc2538-bsl.py -p COM3 --invoke-bootloader 3 -ewv znp_CC2652P.hex
 
 ### Прошивка стиков rev.2.1E и rev.2.3E
 
 Нажатие кнопок не требуется.
 
-    python.exe cc2538-bsl.py -p COM3 --bootloader-invert-lines -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
+    python.exe cc2538-bsl.py -p COM3 --bootloader-invert-lines -ewv znp_CC2652P.hex
 
 ### Прошивка стиков rev.2.5E, rev.3.0E, rev.3.2E, rev.3.2R
 
 Нажатие кнопок не требуется.
 
-    python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
+    python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P.hex
 
 ### Прошивка остальных стиков (активация бутлоадера кнопками)
 Зажать кнопки RESET (RST) и FLASH (BSL), отпускаете RESET, затем отпускаете FLASH.
@@ -77,7 +77,7 @@ pip3 install intelhex
 
 Зажать кнопку FLASH (BSL), вставить стик в USB, отпустить FLASH.
 
-    python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
+    python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P.hex
 
 Процесс выглядит примерно так:
 
