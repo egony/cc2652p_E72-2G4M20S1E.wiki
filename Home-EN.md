@@ -16,7 +16,7 @@ One of the features of this module is that it uses generator and RF-Switch setti
 
 Devices can be flashedvia jtag [like cc2538 chip](https://modkam.ru/?p=1188), but the CC1352P1F chip should be selected. 
 
-After the first flashing via jtag, it is possible to flash without using a programmer via a backdoor bootloader (via USB, if we are talking about sticks). Notes for the firmware in [this archive](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip).
+After the first flashing via jtag, it is possible to flash without using a programmer via a backdoor bootloader (via USB, if we are talking about sticks). Notes for the firmware flashing can be found [on this page](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing).
 
 Below you can see devices (ZigBee coordinators) based on these modules.
  
