@@ -2,7 +2,7 @@ UNDER CONSTRUCTION
 
 # Прошивка стиков v4 (cc2652/cc1352) c помощью питоновского прошивальщика.
 
-Проверено на Windows 7 x64 + python 3.8.6 на моих стиках (https://github.com/egony).
+Проверено на Windows 7 x64 + python 3.8.6.
 На линуксе все аналогично.
 
 ----
@@ -15,8 +15,7 @@ UNDER CONSTRUCTION
 активируется НЕ через пин DIO_15 - есть шанс получить кирпич, кторый можно поднять только программатором!
 
 ### Внимание!
-Если качаете прошивку от KoenKK, сверьтесь с типом своего стика в табличке:
-https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin
+Если качаете прошивку от KoenKK, сверьтесь с типом своего стика в [табличке](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin).
 
 ----
 
@@ -24,20 +23,20 @@ https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0
 
 ### Вариант 1
 
-Качаем и устанавливаем python 3.8.6: http://www.python.org/download
+Качаем и устанавливаем [python 3.8.6](http://www.python.org/download).
 
 Устанавливаем необходимые дополнения:
 pip3 install pyserial
 pip3 install intelhex
 
-Распаковываем прошивальщик (файл cc2538-bsl.py).
-Это дважды модифицированный прошивальщик https://github.com/JelmerT/cc2538-bsl (в нем модификации 
+Распаковываем прошивальщик ([файл cc2538-bsl.py](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/cc2538-bsl.zip)).
+Это дважды модифицированный прошивальщик [отсюда](https://github.com/JelmerT/cc2538-bsl) (в нем модификации 
 от jethome и мои). Оригинальный прошивальщик шьет не все ревизии стиков.
 
 
 ### Вариант 2
 
-Используем exe-файл cc2538-bsl_x64.exe (питон и его модули ставить не нужно).
+Используем exe-файл [cc2538-bsl_x64.exe](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/cc2538-bsl_x64.zip) (питон и его модули ставить не нужно).
 
 ----
 
