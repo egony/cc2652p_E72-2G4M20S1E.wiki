@@ -70,9 +70,11 @@ pip3 install intelhex
 
     python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
 
-### Прошивка остальных стиков (активация бутлоадера кнопками).
+### Прошивка остальных стиков (активация бутлоадера кнопками)
 Зажать кнопки RESET (RST) и FLASH (BSL), отпускаете RESET, затем отпускаете FLASH.
+
 или
+
 Зажать кнопку FLASH (BSL), вставить стик в USB, отпустить FLASH.
 
     python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
