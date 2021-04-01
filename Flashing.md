@@ -48,9 +48,7 @@ pip3 install intelhex
 Процесс прошивки для стиков разных ревизий выглядит по-разному из-за разных методов активации 
 бутлоадера (кнопками или автоматически). 
 
-### Внимание!!! 
-
-Все нижесказанное справедливо ТОЛЬКО для стиков, которые собирал я лично. 
+Внимание!!! Все нижесказанное справедливо ТОЛЬКО для стиков, которые собирал я лично. 
 
 Ревизию стика можно посмотреть на плате стика.
 
@@ -58,26 +56,26 @@ pip3 install intelhex
 
 Нажатие кнопок не требуется.
 
-python.exe cc2538-bsl.py -p COM3 --invoke-bootloader 3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
+    python.exe cc2538-bsl.py -p COM3 --invoke-bootloader 3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
 
 ### Прошивка стиков rev.2.1E и rev.2.3E
 
 Нажатие кнопок не требуется.
 
-python.exe cc2538-bsl.py -p COM3 --bootloader-invert-lines -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
+    python.exe cc2538-bsl.py -p COM3 --bootloader-invert-lines -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
 
 ### Прошивка стиков rev.2.5E, rev.3.0E, rev.3.2E, rev.3.2R
 
 Нажатие кнопок не требуется.
 
-python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
+    python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
 
 ### Прошивка остальных стиков (активация бутлоадера кнопками).
 Зажать кнопки RESET (RST) и FLASH (BSL), отпускаете RESET, затем отпускаете FLASH.
 или
 Зажать кнопку FLASH (BSL), вставить стик в USB, отпустить FLASH.
 
-python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
+    python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P_E72_sdk_4_40_00_44_20210319.hex
 
 Процесс выглядит примерно так:
 
