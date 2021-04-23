@@ -109,3 +109,5 @@ pip3 install intelhex
 Командная строка будет выглядеть примерно так:
 
     node zStackEraseAllNvMem.js /dev/ttyUSB0
+
+По окончании очистки, возможно, потребуется переткнуть стик в USB или нажать RESET.
