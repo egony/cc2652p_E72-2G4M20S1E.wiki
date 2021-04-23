@@ -16,7 +16,7 @@
 
 ### Внимание!
 
-Если качаете прошивку от KoenKK, сверьтесь с типом своего стика в [табличке](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin).
+Если планируете прошить прошивку от KoenKK, сверьтесь с типом своего стика в [табличке](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin).
 
 ----
 
@@ -96,5 +96,14 @@ pip3 install intelhex
     Verifying by comparing CRC32 calculations.
         Verified (match: 0x55e2e461)
 
-По окончании прошивки, возможно, потребуется переткнуть стик в USB или нажать RESET. 
+По окончании прошивки, возможно, потребуется переткнуть стик в USB или нажать RESET.
 
+После прошивки настоятельно рекомендуется очистить память стика (только для прошивок координатора, роутеры не нужно чистить).  
+
+## Очистка памяти координатора
+
+Очистка памяти координатора производится скриптом **zStackEraseAllNvMem.js**, который обычно находится в директории /opt/zigbee2mqtt/scripts
+
+Командная строка будет выглядеть примерно так:
+
+    node zStackEraseAllNvMem.js /dev/ttyUSB0
