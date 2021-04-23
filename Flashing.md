@@ -27,8 +27,9 @@
 Качаем и устанавливаем [python 3.8.6](http://www.python.org/download).
 
 Устанавливаем необходимые дополнения:
-pip3 install pyserial
-pip3 install intelhex
+
+    pip3 install pyserial
+    pip3 install intelhex
 
 Распаковываем прошивальщик ([файл cc2538-bsl.py](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/cc2538-bsl.zip)).
 Это дважды модифицированный прошивальщик [отсюда](https://github.com/JelmerT/cc2538-bsl) (в нем модификации 
