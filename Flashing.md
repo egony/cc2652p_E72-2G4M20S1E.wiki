@@ -16,7 +16,7 @@
 
 ### Внимание!
 
-Если планируете прошить прошивку от KoenKK, сверьтесь с типом своего стика в [табличке](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin).
+Если планируете прошить прошивку от Koenkk, сверьтесь с типом своего стика в [табличке](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin).
 
 ----
 
