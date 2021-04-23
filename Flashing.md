@@ -56,15 +56,15 @@
 
 Нажатие кнопок не требуется.
 
-rev.2.0E и rev.1.0R
+rev.**2.0E** и rev.**1.0R**
 
     python.exe cc2538-bsl.py -p COM3 --invoke-bootloader 3 -ewv znp_CC2652P.hex
 
-rev.2.1E и rev.2.3E
+rev.**2.1E** и rev.**2.3E**
 
     python.exe cc2538-bsl.py -p COM3 --bootloader-invert-lines -ewv znp_CC2652P.hex
 
-rev.2.5E, rev.3.0E, rev.3.2E, rev.3.2R
+rev.**2.5E**, rev.**3.0E**, rev.**3.2E**, rev.**3.2R**
 
     python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P.hex
 
