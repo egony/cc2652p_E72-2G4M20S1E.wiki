@@ -55,19 +55,7 @@ It will be something like this:
 
 Case for printing for this board by [ArtBrayko](https://t.me/ArtBrayko) can be [available here](https://www.thingiverse.com/thing:4695634).
 
-## Board with [v3](https://github.com/egony/MODKAM-STICK-V3/wiki) dimensions.
-
-![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E.jpg)
-
-The outlines of the board, the sizes of the elements and the footprints of the connectors are similar to the [v3 stick](https://github.com/egony/MODKAM-STICK-V3/wiki) (so the case for v3 is suitable).
-
-To work with an external antenna, it you must to cut the tracks of the built-in antenna and solder a cable to them to connect to the SMA connector. But, of course, you can just use the built-in antenna.
-
-![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_sch.png)
-
-[Gerber files](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_rev1.0.zip) of this board.
-
-## Shield for single board computers.
+## Shield (Pi Hat) for single board computers.
 
 Shield for single board computers like Raspberry Pi, Orange Pi and others GPIO compatible. Must to be installed on the edge of the GPIO pins (for Raspbery Pi 2..4, there are pins 1-10).
 
