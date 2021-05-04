@@ -56,19 +56,7 @@ _____
 
 Файлы для печати корпуса под эту версию стика разработки [ArtBrayko](https://t.me/ArtBrayko) можно [скачать здесь](https://www.thingiverse.com/thing:4695634).
 
-## Плата в форм-факторе [стика v3](https://github.com/egony/MODKAM-STICK-V3/wiki).
-
-![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E.jpg)
-
-Контуры платы, типоразмеры элементов и посадочные места разъемов аналогичны [стику v3](https://github.com/egony/MODKAM-STICK-V3/wiki) (т.е. корпус от v3 подходит).
-
-Для работы со внешней антенной предполагается перерезание дорожек встроенной антенны и подпаивание к ним кабеля для соединения с SMA разъемом. Но, конечно, можно не распаивать SMA и использовать встроенную антенну.
-
-![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_sch.png)
-
-[Герберы](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_rev1.0.zip) этой платы.
-
-## Шилд для одноплатников.
+## Шилд для одноплатников (Pi Hat).
 
 Шилд для одноплатников типа Raspberry Pi, Orange Pi и совместимых по разъему GPIO. Устанавливается на край гребенки GPIO (для Raspbery Pi 2..4 это пины 1-10).
 
