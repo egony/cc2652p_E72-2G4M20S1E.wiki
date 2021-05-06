@@ -16,7 +16,7 @@ One of the features of this module is that it uses generator and RF-Switch setti
 
 Modules can be flashed via jtag [similar to the cc2538 chip](https://modkam.ru/?p=1188), but **CC1352P1F** chip should be selected. You can also flash [via jtag using Raspberry Pi](https://www.youtube.com/watch?v=0XOozGlbU7U), but this method does not always work.
 
-After the first flashing via jtag, it is possible to flash without programmer, using the BSL - backdoor serial loader built into the chip. USB dongles are flashed via USB, shields (Pi hats) - directly on the single board computers. Flashing instructions - [on this page](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing).
+After the first flashing via jtag, it is possible to flash without programmer, using the BSL - backdoor serial loader built into the chip. USB dongles are flashed via USB, shields (Pi hats) - directly on the single board computers. Flashing instructions - [on this page](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing-EN).
 
 Some modules come with BSL activated. They can be flashed first time without a programmer. But impossible to predict if BSL activated in a particular module. 
 
