@@ -102,7 +102,7 @@ After flashing, it is strongly recommended to clear the stick memory (only for c
 
 During the flashing process, the coordinator's memory (NVMEM) may contain arbitrary data, which may in some cases prevent NVMEM recovery from the zigbee2mqtt backup.
 
-The coordinator's memory is cleared by the **zStackEraseAllNvMem.js** script, which is usually located in the /opt/ zigbee2mqtt/scripts directory
+The coordinator's memory is cleared by the **zStackEraseAllNvMem.js** script, which is usually located in the /opt/zigbee2mqtt/scripts directory
 
 The command line will look something like this:
 
