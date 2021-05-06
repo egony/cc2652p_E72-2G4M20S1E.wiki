@@ -1,6 +1,7 @@
 # Flashing sticks/shields v4 (cc2652/cc1352) using a python flasher.
 
 Tested on Windows 7 x64 + python 3.8.6.
+
 Everything is the same on Linux.
 
 ----
@@ -30,7 +31,7 @@ Install necessary add-ons:
     pip3 install pyserial
     pip3 install intelhex
 
-Unpack the flasher ([file cc2538-bsl.py](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/cc2538-bsl.zip)). This is a double-modified flasher from JelmerT (there are modifications from jethome and mine). [Original](https://github.com/JelmerT/cc2538-bsl) flasher does not flash all revisions of my boards, so it should not be used.
+Unpack the flasher ([file cc2538-bsl.py](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/cc2538-bsl.zip)). This is a double-modified flasher from JelmerT (modified by jethome and mine). [Original](https://github.com/JelmerT/cc2538-bsl) flasher does not flash all revisions of my boards, so it should not be used.
 
 ### Option 2
 
@@ -38,7 +39,7 @@ Use the precompiled exe file [cc2538-bsl_x64.exe](https://github.com/egony/cc265
 
 ----
 
-## Firmware
+## Flashing process
 
 The process of flashing for sticks of different revisions looks different due to different methods of activating the bootloader - by buttons or automatically (Auto BSL).
 
@@ -64,7 +65,7 @@ rev. **2.5E** and rev. **3.xX**
 
     python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P.hex
 
-### Flashing the rest of the sticks (activating the bootloader with buttons)
+### Flashing the rest of the sticks and pi shields/hat (activating the bootloader with buttons)
 
 Hold down the RESET (RST) and FLASH (BSL) buttons, release RESET, then release FLASH.
 
@@ -105,6 +106,6 @@ The coordinator's memory is cleared by the **zStackEraseAllNvMem.js** script, wh
 
 The command line will look something like this:
 
-    node zStackEraseAllNvMem.js / dev / ttyUSB0
+    node zStackEraseAllNvMem.js /dev/ttyUSB0
 
 At the end of the flashing, you may need to unplug-plug the stick into USB or press RESET.
