@@ -14,17 +14,19 @@ One of the features of this module is that it uses generator and RF-Switch setti
 
 [Koenkk](https://github.com/Koenkk) now also supports this module in [their firmwares](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin). The firmware for **Zigbeer E72 by Egony** should be used. On March 2021, Koen's firmware does not support LEDs.
 
-Devices can be flashedvia jtag [like cc2538 chip](https://modkam.ru/?p=1188), but the CC1352P1F chip should be selected. 
+Modules can be flashed via jtag [similar to the cc2538 chip](https://modkam.ru/?p=1188), but **CC1352P1F** chip should be selected. You can also flash [via jtag using Raspberry Pi](https://www.youtube.com/watch?v=0XOozGlbU7U), but this method does not always work.
 
-After the first flashing via jtag, it is possible to flash without using a programmer via a backdoor bootloader (via USB, if we are talking about sticks). Notes for the firmware flashing can be found [on this page](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing).
+After the first flashing via jtag, it is possible to flash without programmer, using the BSL - backdoor serial loader built into the chip. USB dongles are flashed via USB, shields (Pi hats) - directly on the single board computers. Flashing instructions - [on this page](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing).
+
+Some modules come with BSL activated. They can be flashed first time without a programmer. But impossible to predict if BSL activated in a particular module. 
 
 Below you can see devices (ZigBee coordinators) based on these modules.
  
 The sizes and types of components are the same as in the v3 stick:
-- C1,2 - b-case.
+- C1,2 - tantalum, b-case или a-case.
 - C3,4 - 0805 
 - R1-3 - 0805
-- LED1 - green, LED2 - red.
+- LED1 - green, LED2 - red, 1206.
 - Buttons 3*4mm.
 - PCB thickness - 1.6mm.
 
@@ -89,4 +91,6 @@ LEDs are soldered on both sides of the board.
 
 [Gerber files](https://github.com/egony/cc2652p_E72-2G4M20S1E/raw/master/files/Gerber_cc2652_E72-2G4M20S1E_rev1.7.zip) of this board.
 
+## How to buy
 
+If you are interested in these devices and their newer versions - contact me in [Telegram](http://t.me/Egony). 
