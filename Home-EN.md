@@ -23,7 +23,7 @@ Some modules come with BSL activated. They can be flashed first time without a p
 Below you can see devices (ZigBee coordinators) based on these modules.
  
 The sizes and types of components are the same as in the v3 stick:
-- C1,2 - tantalum, b-case или a-case.
+- C1,2 - tantalum, b-case or a-case.
 - C3,4 - 0805 
 - R1-3 - 0805
 - LED1 - green, LED2 - red, 1206.
