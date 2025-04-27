@@ -1,7 +1,5 @@
 # ZigBee stick v4 (Ebyte E72-2G4M20S1E module)
 
-### PCBs and firmware for boards based on Ebyte E72-2G4M20S1E module (cc2652p chip)
-_____
 The entire family of coordinators based on cc1352p/cc2652p chips was given the general name **ZigBee stick v4**, because it based on and inherits the [v3 stick](https://github.com/egony/MODKAM-STICK-V3).
 
 Ebyte module ([E72-2G4M20S1E](https://aliexpress.ru/item/1005001265532720.html)) - was first cheap and available DIY module based on new cc2652p chip. 
