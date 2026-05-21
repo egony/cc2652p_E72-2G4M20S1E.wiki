@@ -61,7 +61,7 @@ rev. **2.1E** and rev. **2.3E**
 
     python.exe cc2538-bsl.py -p COM3 --bootloader-invert-lines -ewv znp_CC2652P.hex
 
-rev. **2.5E** and rev. **3.xX**
+rev. **2.5E**, rev. **3.xX** and rev. **4.xX**
 
     python.exe cc2538-bsl.py -p COM3 -ewv znp_CC2652P.hex
 
